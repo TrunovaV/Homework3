@@ -53,6 +53,29 @@ public class Main {
         System.out.println("За месяц машина произвела " + productionOfBottelsInOneMonth + " штук бутылок");
 
         System.out.println("Задача 5");
+        byte totalCansOfPaint = 120;
+        byte forOneClassOfWhitePaint = 2;
+        byte forOneClassOfBrownPaint = 4;
+        int totalClasses = totalCansOfPaint / (forOneClassOfWhitePaint + forOneClassOfBrownPaint);
+        int totalCansWhitePaint = totalClasses * forOneClassOfWhitePaint;
+        int totalCansBrownPaint = totalClasses * forOneClassOfBrownPaint;
+        System.out.println("В школе, где " + totalClasses + " классов, нужно " + totalCansWhitePaint +
+                " банок белой краски и " + totalCansBrownPaint + " банок коричневой краски");
+
+        System.out.println("Задача 6");
+        byte weightOneBanana = 80;
+        byte weightOneHundredMlMilk = 105;
+        byte weightOneIceCreamBar = 100;
+        byte weightOneEgge = 70;
+        int totalWeightBananas = weightOneBanana * 5;
+        int totalWeightMilk = weightOneHundredMlMilk * 2;
+        int totalWeightIceCream = weightOneIceCreamBar * 2;
+        int totalWeightEgges = weightOneEgge * 5;
+        int weightSpotrlyBrekfast = totalWeightBananas + totalWeightMilk + totalWeightIceCream + totalWeightEgges;
+        float weightSportlyBrekfastInKg = weightSpotrlyBrekfast / 1000f;
+        System.out.println("Вес спортивного завтрака " + weightSpotrlyBrekfast + " грамм");
+        System.out.println("Вес спортивного завтрака " + weightSportlyBrekfastInKg + " килограмм");
+
 
 
 
