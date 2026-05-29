@@ -76,6 +76,45 @@ public class Main {
         System.out.println("Вес спортивного завтрака " + weightSpotrlyBrekfast + " грамм");
         System.out.println("Вес спортивного завтрака " + weightSportlyBrekfastInKg + " килограмм");
 
+        System.out.println("Задача 7");
+
+        byte weightToLoseKg = 7;
+        int weightToLoseG = weightToLoseKg * 1000;
+        int howManyDaysIfLose250GramsInDay = weightToLoseG / 250;
+        int howManyDaysIfLose500GramsInDay = weightToLoseG / 500;
+        int howManyDaysOnAverage = (howManyDaysIfLose250GramsInDay + howManyDaysIfLose500GramsInDay) / 2;
+        System.out.println("Если каждый день худеть по 250 грамм, то на похудение на 7 кг уйдет "
+                + howManyDaysIfLose250GramsInDay + " дней");
+        System.out.println("Если каждый день худеть по 500 грамм, то на похудение на 7 кг удет "
+                + howManyDaysIfLose500GramsInDay + " дней");
+        System.out.println("Если каждый день худеть от 250 грамм до 500 грамм, то в среднем на похудение на 7 кг уйдет "
+                + howManyDaysOnAverage + " дней");
+
+        System.out.println("Задача 8");
+        int mariaIsSalary = 67760;
+        int denisIsSalary = 83690;
+        int kristinaIsSalary = 76230;
+        int increaseMariaIsSalaryBy10Percent = mariaIsSalary + mariaIsSalary * 10 / 100;
+        int increaseDenisIsSalaryBy10Percent = denisIsSalary + denisIsSalary * 10 / 100;
+        int increaseKristinaIsSalaryBy10Percent = kristinaIsSalary + kristinaIsSalary * 10 / 100;
+        int mariaIsYearlySalary = mariaIsSalary * 12;
+        int denisIsYearlySalary = denisIsSalary * 12;
+        int kristinaIsYearlySalary = kristinaIsSalary * 12;
+        int mariaIsYearlySalaryNew = increaseMariaIsSalaryBy10Percent * 12;
+        int denisIsYearlySalaryNew = increaseDenisIsSalaryBy10Percent * 12;
+        int kristinaIsYearlySalaryNew = increaseKristinaIsSalaryBy10Percent * 12;
+        int mariaIsYearlyIncomeIncreasedBy = mariaIsYearlySalaryNew - mariaIsYearlySalary;
+        int denisIsYearlyIncomeIncreasedBy = denisIsYearlySalaryNew - denisIsYearlySalary;
+        int kristinaYearlyIncomeIncreasedBy = kristinaIsYearlySalaryNew - kristinaIsYearlySalary;
+        System.out.println("Маша теперь получает " + increaseMariaIsSalaryBy10Percent +
+                " рублей. Годовой доход вырос на " + mariaIsYearlyIncomeIncreasedBy + " рублей");
+        System.out.println("Денис теперь получает " + increaseDenisIsSalaryBy10Percent +
+                " рублей. Годовой доход вырос на " + denisIsYearlyIncomeIncreasedBy + " рублей");
+        System.out.println("Кристина теперь получает " + increaseKristinaIsSalaryBy10Percent +
+                " рублей. Годовой доход вырос на " + kristinaYearlyIncomeIncreasedBy + " рублей");
+
+
+
 
 
 
